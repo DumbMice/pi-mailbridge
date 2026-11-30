@@ -13,7 +13,9 @@ When you step away from [pi](https://pi.dev), it can email you its last answer o
 
 ## Quick start
 
-Install the extension for pi (Node.js ≥ 22.6):
+Mailbridge `0.3.2` was tested with pi `1.6.1`, including starting a session in tmux. Mailbridge itself requires Node.js ≥ 22.6; pi `1.6.1` requires Node.js ≥ 22.19.0.
+
+Install the extension:
 
 ```bash
 pi install npm:@dumbmice/pi-mailbridge
@@ -100,4 +102,4 @@ Stop the starter if you run it. Remove the extension with `pi remove npm:@dumbmi
 
 - [Settings, command reference and headless CLI](https://github.com/DumbMice/pi-mailbridge/blob/main/docs/REFERENCE.md), including `pi-mailbridge --check`, `pi-mailbridge --smoke` and `--prime`.
 - [Mail flow diagram](https://cdn.jsdelivr.net/npm/@dumbmice/pi-mailbridge@latest/docs/images/flow.svg), [architecture](https://github.com/DumbMice/pi-mailbridge/blob/main/docs/ARCHITECTURE.md) and [design notes](https://github.com/DumbMice/pi-mailbridge/blob/main/docs/MAPPING.md).
-- [Release notes](https://github.com/DumbMice/pi-mailbridge/blob/main/CHANGELOG.md) for `0.3.2`. [MIT license](https://github.com/DumbMice/pi-mailbridge/blob/main/LICENSE).
+- [Release notes](https://github.com/DumbMice/pi-mailbridge/blob/main/CHANGELOG.md) for `0.3.3`. [MIT license](https://github.com/DumbMice/pi-mailbridge/blob/main/LICENSE).

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.3 — 2026-11-30
+
+The README records the compatibility check of Mailbridge `0.3.2` with pi `1.6.1` and distinguishes their Node.js requirements. No runtime code or dependency requirements changed.
+
 ## 0.3.2 — 2026-11-19
 
 The README now walks through connecting a mailbox and replying to your first notification. Settings and commands, the optional session starter, and troubleshooting have separate guides. No runtime behaviour or configuration defaults changed.
